@@ -1,0 +1,66 @@
+<!-- javascript button logic - Instagram Style  -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="button logic" content="javascript button logic - Instagram Style">
+    <title>Javascript button logic</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="d-flex justify-content-center align-items-center">
+    <div class="card p-2">
+        <div class="post-container" id="post">
+            <img src="birds.jpg" class="post-img rounded">
+        </div>
+
+        <div class="p-3">
+            <div class="d-flex justify-content-between mb-2">
+                <div class="d-flex gap-3">
+
+                    <i id="likeIcon" class="bi bi-heart icon-btn"></i>
+                    <i id="chatIcon" class="bi bi-chat icon-btn"></i>
+                    <i class="bi bi-send icon-btn"></i>
+                </div>
+                <i id="bookmarkIcon" class="bi bi-bookmark icon-btn"></i>
+            </div>
+
+            <div id="savedText" class="text-light small mt-2 d-none">
+                Saved✅
+            </div>
+
+            <div class="fw-semibold">
+                <span id="likeCount">2500</span> Likes
+            </div>
+            <div id="commentBox" class="mt-2 d-none">
+                <input type="text" class="form-control" placeholder="Add a comment...">
+            </div>
+
+            <div class="small opacity-75">
+                Nature’s palette 🎨 at its best
+                #NaturePerfection #ColorsOfNature #PhotographyLovers #NatureGram
+            </div>
+        </div>
+
+        <div class="d-flex justify-content-around py-2 bottom-nav rounded-bottom">
+            <i class="bi bi-house"></i>
+            <i class="bi bi-search"></i>
+            <i class="bi bi-plus-square"></i>
+            <i class="bi bi-film"></i>
+            <i class="bi bi-person"></i>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
